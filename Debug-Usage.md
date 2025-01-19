@@ -1,6 +1,6 @@
 ## About
 
-ℹ️ Optional command-line flag
+💁‍♂️ Optional command-line flag.
 
 ℹ️ The `-debug` command-line flag displays the state and format of the original payload during encryption/obfuscation. This is useful if you want to observe the original payload in a selected programming language. 
 
