@@ -1,4 +1,63 @@
-Welcome to the Supernova wiki!
+# Welcome to the Supernova wiki!
 
+## Introduction
 
-**To Be Announced!**
+Supernova is an open-source tool that empowers users to securely encrypt and/or obfuscate their raw shellcode. Supernova is written in Golang, a cross-platform language, enabling its use on both Windows and Linux systems.
+
+Supernova offers automatic conversion of the encrypted shellcode into formats compatible with various programming languages, including:
+
+* C
+* C#
+* Rust
+* Nim
+* Golang
+* Python
+* Perl
+* PowerShell
+* VBA 
+* Java
+* Ruby
+* Raw 
+
+Also, it supports a variety of different ciphers, including:
+
+* ROT
+* XOR
+* RC4
+* AES (AES-128-CBC, AES-192-CBC, AES-256-CBC)
+* Chacha20 
+
+Supernova supports various obfuscation techniques, which make the malicious shellcode appear as if it were:
+
+* IPv4
+* IPv6
+* MAC
+* UUID
+
+## Installation
+
+You can use the [precompiled binaries](https://github.com/nickvourd/Supernova/releases), or you can manually install Supernova by following the next steps:
+
+1) Clone the repository by executing the following command:
+
+```
+git clone https://github.com/nickvourd/Supernova.git
+```
+
+2) Once the repository is cloned, navigate into the Supernova directory:
+
+```
+cd Supernova
+```
+
+3) Install the third-party dependencies:
+
+```
+go mod download
+```
+
+4) Build Supernova with the following command:
+
+```
+go build Supernova
+```
