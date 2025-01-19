@@ -10,4 +10,6 @@
 ./Supernova -input <path_to_raw_payload_file> -enc rot -lang csharp -key <key_size_number-> -debug
 ```
 
+![Debug Usage Example Command](https://github.com/nickvourd/Supernova/blob/main/Pictures/Debug-Usage-Example-2.png)
+
 ![Debug Usage Example](https://github.com/nickvourd/Supernova/blob/main/Pictures/Debug-Usage-Example.png)
