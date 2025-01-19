@@ -12,4 +12,6 @@
 ./Supernova -input <path_to_raw_payload_file> -enc xor -lang csharp -key <key_size_number> -var nickvourd
 ```
 
+Outcome:
+
 ![Dynamic Variable Example](https://github.com/nickvourd/Supernova/blob/main/Pictures/Wiki-Pictures/Dynamic-Variable-Example.png)
