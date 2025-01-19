@@ -42,3 +42,7 @@ For ChaCha20 encryption, the `-key` command-line flag **ONLY ACCEPTS** the value
 ⚠️ If you provide any key number other than the `32` value, the ChaCha20 encryption will not work, and you will receive the following error message:
 
 ![Chacha20 Key Usage Error](https://github.com/nickvourd/Supernova/blob/main/Pictures/Wiki-Pictures/Chacha20_key-Usage-Error.png)
+
+### Obfuscation & Key
+
+⚠️ For standard obfuscation techniques, the key is irrelevant.
