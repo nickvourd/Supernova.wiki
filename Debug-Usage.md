@@ -9,7 +9,7 @@
 ℹ️ The following example illustrates how an adversary uses ROT encoding with the C# language option in conjunction with the debug flag:
 
 ```
-./Supernova -input <path_to_raw_payload_file> -enc rot -lang csharp -key <key_size_number-> -debug
+./Supernova -input <path_to_raw_payload_file> -enc rot -lang csharp -key <key_size_number> -debug
 ```
 
 ![Debug Usage Example Command](https://github.com/nickvourd/Supernova/blob/main/Pictures/Wiki-Pictures/Debug-Usage-Example-2.png)
