@@ -1,6 +1,6 @@
 ## About
 
-ℹ️ Optional command-line flag.
+💁‍♂️ Optional command-line flag.
 
 ℹ️ Dynamic variable name is used to insert the desired variable name for the shellcode payload. This approach adds flexibility to the output code by incorporating variables, improving its copy-and-paste utility. Use the `-var` switch with your preferred value. The default value is `shellcode`.
 
