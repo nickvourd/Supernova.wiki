@@ -45,4 +45,4 @@ For ChaCha20 encryption, the `-key` command-line flag **ONLY ACCEPTS** the value
 
 ### Obfuscation & Key
 
-⚠️ For standard obfuscation techniques, the key is irrelevant.
+⚠️ For standard obfuscation techniques, the key command-line flag is irrelevant. So, no need to use it.
