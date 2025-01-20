@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Supernova is an open-source tool that empowers users to securely encrypt and/or obfuscate their raw shellcode. Supernova is written in Golang, a cross-platform language, enabling its use on both Windows and Linux systems.
+Supernova is an open-source tool that empowers users to securely encrypt and/or obfuscate their raw shellcode. Supernova is written in Golang, a cross-platform language, making it compatible with Windows, Linux, and macOS.
 
 Supernova offers automatic conversion of the encrypted shellcode into formats compatible with various programming languages, including:
 
