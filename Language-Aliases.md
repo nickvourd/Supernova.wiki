@@ -2,20 +2,20 @@
 
 ℹ️ The `-lang` command-line flag is mandatory for encryption and/or obfuscation process. It supports different values corresponding to various languages. The following table lists the supported languages and their available aliases:
 
-| Language Value | Alias Value | Alias Value 2 | Alias Value 3 |
-|:--------------:|:-----------:|:-------------:|:-------------:|
-| c              | ❌          | ❌            | ❌            |
-| csharp         | c#          | cs            | c-sharp       |
-| go             | golang      | go-lang       | ❌            |
-| java           | ❌          | ❌            | ❌            |
-| nim            | nimlang     | nim-lang      | ❌            |
-| perl           | pl          | ❌            | ❌            |
-| powershell     | pwsh        | ps1           | pshell        |
-| python         | py          | ❌            | ❌            |
-| raw            | bin         | ❌            | ❌            |
-| ruby           | rb          | ❌            | ❌            |
-| rust           | rustlang    | rust-lang     | rs            |
-| vba            | office      | ❌            | ❌            |
+| Language Value | Alias Value | Alias Value 2 | Alias Value 3 | Alias Value 4 | Alias Value 5 |
+|:--------------:|:-----------:|:-------------:|:-------------:|:-------------:|:-------------:|
+| c              | ❌          | ❌            | ❌            | ❌            | ❌            |
+| csharp         | c#          | cs            | c-sharp       |.net          |  net         |
+| go             | golang      | go-lang       | ❌            |❌            | ❌            |
+| java           | ❌          | ❌            | ❌            |❌            | ❌            |
+| nim            | nimlang     | nim-lang      | ❌            |❌            | ❌            |
+| perl           | pl          | ❌            | ❌            |❌            | ❌            |
+| powershell     | pwsh        | ps1           | pshell        |❌            | ❌            |
+| python         | py          | ❌            | ❌            |❌            | ❌            |
+| raw            | bin         | ❌            | ❌            |❌            | ❌            |
+| ruby           | rb          | ❌            | ❌            |❌            | ❌            |
+| rust           | rustlang    | rust-lang     | rs            |❌            | ❌            |
+| vba            | office      | ❌            | ❌            |❌            | ❌            |
 
 ## Usage Example
 
